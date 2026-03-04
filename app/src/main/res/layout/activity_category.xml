@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    tools:context=".category">
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="User Dashboard"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:paddingBottom="16dp" />
+
+    <!-- ROW 1 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:weightSum="2"
+        android:padding="8dp">
+
+        <Button
+            android:id="@+id/btn_one"
+            android:layout_width="0dp"
+            android:layout_height="65dp"
+            android:layout_weight="1"
+            android:text="Items"
+            android:textSize="14sp"
+            android:onClick="bone"
+            android:background="@drawable/button_primary"
+            android:textColor="@android:color/white"
+            android:layout_margin="6dp"/>
+
+        <Button
+            android:id="@+id/btn_two"
+            android:layout_width="0dp"
+            android:layout_height="65dp"
+            android:layout_weight="1"
+            android:text="View Cart"
+            android:textSize="14sp"
+            android:onClick="btwo"
+            android:background="@drawable/button_primary"
+            android:textColor="@android:color/white"
+            android:layout_margin="6dp"/>
+    </LinearLayout>
+
+    <!-- ROW 2 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:weightSum="2"
+        android:padding="8dp">
+
+        <Button
+            android:id="@+id/btn_three"
+            android:layout_width="0dp"
+            android:layout_height="65dp"
+            android:layout_weight="1"
+            android:text="Orders"
+            android:textSize="14sp"
+            android:onClick="bthree"
+            android:background="@drawable/button_primary"
+            android:textColor="@android:color/white"
+            android:layout_margin="6dp"/>
+
+        <Button
+            android:id="@+id/btn_four"
+            android:layout_width="0dp"
+            android:layout_height="65dp"
+            android:layout_weight="1"
+            android:text="Logout"
+            android:textSize="14sp"
+            android:onClick="ulogout"
+            android:background="@drawable/button_primary"
+            android:textColor="@android:color/white"
+            android:layout_margin="6dp"/>
+    </LinearLayout>
+
+
+
+
+</LinearLayout>

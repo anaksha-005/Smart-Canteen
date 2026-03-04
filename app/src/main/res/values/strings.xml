@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Cloudkitchan</string>
+
+    <string-array name="Cate">
+        <item>VEG</item>
+        <item>NON VEG</item>
+
+
+    </string-array>
+
+    <string-array name="Sta">
+        <item>Order Confirm</item>
+        <item>Food Ready</item>
+        <item>Food Delivered</item>
+
+
+    </string-array>
+</resources>

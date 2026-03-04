@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/background_color">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Admin Dashboard"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_color"
+        android:layout_marginBottom="32dp"
+        android:layout_gravity="center" />
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        >
+
+        <Button
+            android:id="@+id/btn_view_users"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="View All Users"
+            android:textSize="16sp"
+            android:onClick="vuser"
+            android:background="@android:color/transparent"
+            android:textColor="@color/primary_color"
+            android:drawableStart="@drawable/ic_view"
+            android:drawablePadding="16dp"
+            android:gravity="start|center_vertical"
+            android:paddingStart="24dp" />
+
+    </androidx.cardview.widget.CardView>
+
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        >
+
+        <Button
+            android:id="@+id/btn_add_product"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="Add Items"
+            android:textSize="16sp"
+            android:onClick="addpro"
+            android:background="@android:color/transparent"
+            android:textColor="@color/primary_color"
+            android:drawableStart="@drawable/ic_view"
+            android:drawablePadding="16dp"
+            android:gravity="start|center_vertical"
+            android:paddingStart="24dp" />
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        >
+
+        <Button
+            android:id="@+id/btn_view_product"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="View Items"
+            android:textSize="16sp"
+            android:onClick="viewpro"
+            android:background="@android:color/transparent"
+            android:textColor="@color/primary_color"
+            android:drawableStart="@drawable/ic_view"
+            android:drawablePadding="16dp"
+            android:gravity="start|center_vertical"
+            android:paddingStart="24dp" />
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        >
+
+        <Button
+            android:id="@+id/btn_view_order"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="View Order"
+            android:textSize="16sp"
+            android:onClick="vieword"
+            android:background="@android:color/transparent"
+            android:textColor="@color/primary_color"
+            android:drawableStart="@drawable/ic_view"
+            android:drawablePadding="16dp"
+            android:gravity="start|center_vertical"
+            android:paddingStart="24dp" />
+
+    </androidx.cardview.widget.CardView>
+
+    <Button
+        android:id="@+id/btn_logout"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Logout"
+        android:onClick="alogout"
+        android:textSize="16sp"
+        android:background="@drawable/button_outline"
+        android:textColor="@color/primary_color" />
+
+</LinearLayout>
